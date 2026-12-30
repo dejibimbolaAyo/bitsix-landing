@@ -4,6 +4,7 @@ import React from "react";
 import Expertise from "@app/components/blocks/Expertise/expertise";
 import Hero from "@app/components/blocks/Hero/hero";
 import Innovation from "@app/components/blocks/Innovation/innovation";
+import PurpleEstate from "@app/components/blocks/PurpleEstate/purpleEstate";
 import type {
   HomeQuery,
   HomeBlocksHero,
@@ -33,6 +34,7 @@ export const HomePage: React.FC<PageProps> = ({ data }) => {
       {hero && <Hero data={hero} />}
       {expertise && <Expertise data={expertise} />}
       {innovation && <Innovation data={innovation} />}
+      <PurpleEstate />
     </div>
   );
 };

@@ -28,6 +28,8 @@ Core Remix + TinaCMS application — routes, page components, shared UI, entry p
 
 - The site footer and blog newsletter block use `NewsletterSignup` to embed the active Zoho Campaigns form for the BitSix Newsletter mailing list. Update both the embed and hosted form links together if the Zoho form changes.
 
+- The home page's `PurpleEstate` section links to purple.estate, the studio's own product. Its copy lives in the component, not in Tina. Claim only features that are live there, and never name an estate, a price or a customer. The footer's link to it is in `content/global/footer.mdx`. The picture is a copy of `marketing/assets/home.webp` from the purple.estate project and shows made-up data.
+
 ## Work Guidance
 
 - Adding a new page: create folder under `routes/`, add `route.tsx` and `page.tsx`, register route in `vite.config.ts`, add TinaCMS collection if needed, create block components if needed
