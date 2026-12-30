@@ -89,7 +89,7 @@ GitHub Actions workflow for pull request checks and Cloudflare Pages production 
 
 ### app/
 Core Remix + TinaCMS application — routes, components, entry points, and styles.
-- `app/components/blocks/` — page-section components (43 block types)
+- `app/components/blocks/` — page-section components (44 block types)
 - `app/components/ui/` — shared UI primitives (Carousel, BlogPost, Icons)
 - `app/routes/` — route definitions with route.tsx/page.tsx pattern
 
